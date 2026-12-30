@@ -1,18 +1,28 @@
-# About Me:
-AI/ML Engineer | MLOps & Data Engineering | Building Scalable, Production-Ready AI Systems<br><br>I am a Data Scientist and Machine Learning Engineer specializing in building, automating, and deploying production-ready AI systems. My core focus is bridging the gap between isolated machine learning models and real-world business applications through structured MLOps pipelines, robust APIs, and scalable infrastructure<br><br>I engineer end-to-end data workflows—from raw data ingestion to deployment—ensuring that complex datasets translate into reliable, explainable, and actionable insights. Through my professional internships at Deloitte and Zenoti, I developed a strong foundation in scalable data processing, dashboard automation, and delivering stakeholder-focused analytics.<br><br>I have architected ML-backed applications across diverse domains, including:<br><br>*Predictive Analytics: Customer churn prediction models using XGBoost.<br>*Financial Technology: Event-based algorithmic trading analytics leveraging FinBERT.<br>*Supply Chain & Logistics: Geospatial demand forecasting and structured reporting.<br><br>My current technical focus includes:<br> <br> MLOps & Deployment: Docker, MLflow, GitHub Actions<br> Machine Learning & Data Science: Python, SQL, Pandas, NumPy, scikit-learn, XGBoost<br> Backend & APIs: FastAPI, REST APIs, schema design, caching<br> Data Engineering: ETL workflows, batch processing, data validation<br> Databases & Monitoring: PostgreSQL, model monitoring workflows<br> Generative AI & NLP: Hugging Face, Transformers, FinBERT, NLP model deployment<br><br>I am currently seeking opportunities in Machine Learning Engineering, AI Deployment, Data Engineering, Generative AI Systems, and Applied Data Science.<br><br>I am open to connecting with professionals, teams, and organizations working on production-ready AI, data platforms, and intelligent automation systems
+# Rahul Das
 
+I build and test AI systems: coding-agent benchmarks, LLM evaluation,
+RAG and Python backends. I also analyse data with SQL, Python and Power BI.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/uniqueboyrd) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rahul-das-541019383) 
+**Open to work** in Bangalore or remote: data analytics, data science,
+AI/GenAI engineering, LLM evaluation and Python backend.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=itzrahuldas&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=itzrahuldas&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=itzrahuldas&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+## Experience
 
----
-[![](https://komarev.com/ghpvc/?username=itzrahuldas&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Data Science Intern, Zenoti** (January to April 2026)
+- **B.Tech in Computer Science, RGIPT** (2026)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Projects
+
+- [LearnLoop](https://github.com/itzrahuldas/LearnLoop): which ad campaigns to
+  scale, cut or fix, using Python, DuckDB SQL and attribution rules
+- [ai-reel-studio](https://github.com/itzrahuldas/ai-reel-studio): a FastAPI,
+  Celery and Next.js app for making short videos, with 178 backend tests and CI
+- [composio-research-agent](https://github.com/itzrahuldas/composio-research-agent):
+  turns API documentation into structured data, with accuracy checked on 135 fields
+
+## Tools
+
+Python, SQL, FastAPI, PostgreSQL, Redis, Celery, Docker, DuckDB, pandas,
+scikit-learn, XGBoost, Power BI
+
+[LinkedIn](https://linkedin.com/in/rahul-das-541019383)
